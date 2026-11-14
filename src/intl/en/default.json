@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/intl",
+  "id": "origin-en",
+  "name": "English",
+  "description": "English locale for Origin portfolio",
+  "locale": "en",
+  "navigation": {
+    "work": "Work",
+    "timeline": "Timeline",
+    "studies": "Studies",
+    "lab": "Lab",
+    "atlas": "Atlas",
+    "notes": "Notes",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "I like problems that take a long time to solve.",
+    "ticker": "Origin · Luxembourg · Live time"
+  },
+  "sections": {
+    "timeline": "Timeline",
+    "projects": "Projects",
+    "about": "About",
+    "notes": "Notes"
+  },
+  "cta": {
+    "contact": "Contact"
+  }
+}

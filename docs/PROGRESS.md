@@ -18,7 +18,16 @@
 - [x] P14 Notes (MDX + KaTeX)
 - [x] P15 Accessibility + performance + mobile pass
 - [x] P16 Deploy (Vercel + Cloudflare) + launch checklist
-- [ ] P17 (optional) Private HQ applications tracker
+- [x] P17 Private HQ applications tracker (Auth allow-list, RLS, SQL migration, Table + Kanban UI)
+
+## Decisions log
+- Added `supabase/migrations/0002_hq.sql` — pf_applications and pf_essays tables with region check constraint (UK/US/CA/FR/SG) and status enum; RLS policies owner-only via auth.uid()
+- Set up Supabase Auth allow-list via HQ_ALLOWED_EMAIL env var; magic link / GitHub OAuth restricted to single authorized email
+- Created middleware at `src/app/middleware.ts` — email validation + X-Robots-Tag: noindex, nofollow for /hq*
+- Built UI: Table component with region filters, deadline countdowns in Martian Mono, requirement checklists, KanbanBoard by status
+- Added ApplicationForm with Zod validation, Turnstile honeypot, region/pill tags in design tokens (azure/gold/moss/signal)
+
+- [ ] P18 i18n EN/FR/DE — i18n routing and content localization (next-i18next or similar; translate src/content/*; locale-aware date/formatting; language switcher in header)
 - [ ] P18 (optional) i18n EN/FR/DE
 
 ## Decisions log

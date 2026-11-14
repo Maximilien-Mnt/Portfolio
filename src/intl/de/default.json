@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json.schemastore.org/intl",
+  "id": "origin-de",
+  "name": "Deutsch",
+  "description": "Deutsches Locale für Origin Portfolio",
+  "locale": "de",
+  "navigation": {
+    "work": "Arbeit",
+    "timeline": "Zeitachse",
+    "studies": "Studien",
+    "lab": "Lab",
+    "atlas": "Atlas",
+    "notes": "Notizen",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Ich mag Probleme, die lange gelöst werden müssen.",
+    "ticker": "Origin · Luxemburg · Live-Zeit"
+  },
+  "sections": {
+    "timeline": "Timeline",
+    "projects": "Projekte",
+    "about": "Über mich",
+    "notes": "Notizen"
+  },
+  "cta": {
+    "contact": "Kontakt"
+  }
+}
