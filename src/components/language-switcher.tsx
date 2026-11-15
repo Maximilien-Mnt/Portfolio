@@ -25,7 +25,7 @@ export function LanguageSwitcher({
     } else {
       setLocale(defaultLocale);
     }
-  }, []);
+  }, [defaultLocale, supportedLocales]);
 
   const supportedLocales = locales.map((l) => l.code);
 
@@ -34,8 +34,8 @@ export function LanguageSwitcher({
       {locales.map((lang) => (
         <Button
           key={lang.code}
-          variant="outline"
-          size="icon"
+          variant="ghost"
+          size="sm"
           className={cn(
             "p-2 rounded-md",
             locale === lang.code ? "signal-ink" : "",
@@ -43,7 +43,7 @@ export function LanguageSwitcher({
           )}
           onClick={() => onChange(lang.code)}
         >
-          {lang.nativeName}
+          {nativeNames[lang.code]}
         </Button>
       ))}
     </div>
@@ -59,8 +59,3 @@ const nativeNames: Record<SupportedLocale, string> = {
   de: "Deutsch",
 };
 
-const displayNames: Record<SupportedLocale, string> = {
-  en: "EN",
-  fr: "FR",
-  de: "DE",
-};

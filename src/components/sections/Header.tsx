@@ -24,6 +24,7 @@ export function Header({ className }: HeaderProps) {
 
   const toggleMenu = () => setIsMenuOpen((prev) => !prev);
   const closeMenu = () => setIsMenuOpen(false);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
 
   const handleThemeChange = useCallback(
     (next: string) => {

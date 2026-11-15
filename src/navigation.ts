@@ -1,9 +1,6 @@
-import createIntlRoute from "next-intl/route";
-
-export const routing = createIntlRoute({
-  // The default locale used when no locale is specified
+// Simple routing config compatible with next-i18next
+// Locales are defined in next-i18next.config.mjs
+export const routing = {
   defaultLocale: "en",
-
-  // List of locales supported
   locales: ["en", "fr", "de"],
-});
+};

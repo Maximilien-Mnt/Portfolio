@@ -6,7 +6,7 @@ import { cookies } from "next/headers";
 
 const HQ_ALLOWED_EMAIL = process.env.HQ_ALLOWED_EMAIL;
 
-export function middleware(request: NextRequest) {
+export async function middleware(request: NextRequest) {
   const path = request.nextUrl.pathname;
   const isHqPath = path.startsWith("/hq");
 

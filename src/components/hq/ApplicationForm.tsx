@@ -82,9 +82,9 @@ export function ApplicationForm({
           ["UK", "US", "CA", "FR", "SG"].map((region) => (
             <Button
               key={region}
-              variant="outline"
+              variant="ghost"
               size="sm"
-              className={`px-3 py-1 text-xs ${form.region === region ? "signal-ink" : ""}`}
+              className={cn("px-3 py-1 text-xs", form.region === region && "signal-ink")}
               onClick={() => setForm({ ...form, region })}
             >
               {region}

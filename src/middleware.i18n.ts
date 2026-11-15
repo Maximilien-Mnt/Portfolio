@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
-import { routing } from "@/navigation";
+import type { NextRequest } from "next/server";
 
-export function middleware(request) {
+export function middleware(request: NextRequest) {
   return NextResponse.next();
 }
 

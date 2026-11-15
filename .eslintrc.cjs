@@ -7,7 +7,7 @@ module.exports = {
   globals: {
     React: "readonly",
   },
-  extends: ["eslint:recommended", "plugin:react/recommended"],
+  extends: ["eslint:recommended", "plugin:react/recommended", "next/core-web-vitals"],
   parser: "@typescript-eslint/parser",
   parserOptions: {
     ecmaFeatures: { jsx: true },

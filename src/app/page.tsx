@@ -12,7 +12,7 @@ export default function Home() {
         <link rel="icon" href="/icon.svg" type="image/svg+xml" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
 
-        {/* eslint-disable react/no-unknown-property */}</
+        {/* eslint-disable react/no-unknown-property */}
  <link rel="alternate" hreflang="en" href="/en" />
         <link rel="alternate" hreflang="fr" href="/fr" />
         <link rel="alternate" hreflang="de" href="/de" />
